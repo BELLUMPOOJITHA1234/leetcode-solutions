@@ -36,6 +36,7 @@ Solved: 52 (Easy: 26, Medium: 24, Hard: 2)
 | 2333 | [Minimum Sum of Squared Difference](2333-minimum-sum-of-squared-difference/) | Medium | 2026-12-08 |
 | 3882 | [Minimum XOR Path in a Grid](3882-minimum-xor-path-in-a-grid/) | Medium | 2026-12-08 |
 | 31 | [Next Permutation](31-next-permutation/) | Medium | 2026-12-08 |
+| 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-12-08 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-08 |
 | 1122 | [Relative Sort Array](1122-relative-sort-array/) | Easy | 2026-12-08 |
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-08 |
@@ -56,5 +57,4 @@ Solved: 52 (Easy: 26, Medium: 24, Hard: 2)
 | 347 | [Top K Frequent Elements](347-top-k-frequent-elements/) | Medium | 2026-12-08 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-08 |
 | 3483 | [Unique 3-Digit Even Numbers](3483-unique-3-digit-even-numbers/) | Easy | 2026-12-08 |
-| 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-12-08 |
 <!-- LEETHUB:TABLE:END -->
