@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 53 (Easy: 26, Medium: 25, Hard: 2)
+Solved: 54 (Easy: 26, Medium: 26, Hard: 2)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -58,4 +58,5 @@ Solved: 53 (Easy: 26, Medium: 25, Hard: 2)
 | 347 | [Top K Frequent Elements](347-top-k-frequent-elements/) | Medium | 2026-12-09 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-09 |
 | 3483 | [Unique 3-Digit Even Numbers](3483-unique-3-digit-even-numbers/) | Easy | 2026-12-09 |
+| 1011 | [Capacity To Ship Packages Within D Days](1011-capacity-to-ship-packages-within-d-days/) | Medium | 2026-12-09 |
 <!-- LEETHUB:TABLE:END -->
