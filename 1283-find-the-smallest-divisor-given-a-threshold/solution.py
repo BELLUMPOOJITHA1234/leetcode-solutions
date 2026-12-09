@@ -1,4 +1,4 @@
-// 126 ms | 24.3 MB
+// 120 ms | 24.3 MB
 class Solution:
     def smallestDivisor(self, nums: list[int], threshold: int) -> int:
         low=1
@@ -7,7 +7,7 @@ class Solution:
             mid=(low+high)//2
             total=0
             for num in nums:
-                total+=(num+mid-1)//mid
+                total+=math.ceil(num/mid)
             if total>threshold:
                 low=mid+1
             else:
