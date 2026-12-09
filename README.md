@@ -19,6 +19,7 @@ Solved: 53 (Easy: 26, Medium: 25, Hard: 2)
 | 658 | [Find K Closest Elements](658-find-k-closest-elements/) | Medium | 2026-12-09 |
 | 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-09 |
 | 28 | [Find the Index of the First Occurrence in a String](28-find-the-index-of-the-first-occurrence-in-a-string/) | Easy | 2026-12-09 |
+| 1283 | [Find the Smallest Divisor Given a Threshold](1283-find-the-smallest-divisor-given-a-threshold/) | Medium | 2026-12-09 |
 | 278 | [First Bad Version](278-first-bad-version/) | Easy | 2026-12-09 |
 | 41 | [First Missing Positive](41-first-missing-positive/) | Hard | 2026-12-09 |
 | 387 | [First Unique Character in a String](387-first-unique-character-in-a-string/) | Easy | 2026-12-09 |
@@ -57,5 +58,4 @@ Solved: 53 (Easy: 26, Medium: 25, Hard: 2)
 | 347 | [Top K Frequent Elements](347-top-k-frequent-elements/) | Medium | 2026-12-09 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-09 |
 | 3483 | [Unique 3-Digit Even Numbers](3483-unique-3-digit-even-numbers/) | Easy | 2026-12-09 |
-| 1283 | [Find the Smallest Divisor Given a Threshold](1283-find-the-smallest-divisor-given-a-threshold/) | Medium | 2026-12-09 |
 <!-- LEETHUB:TABLE:END -->
