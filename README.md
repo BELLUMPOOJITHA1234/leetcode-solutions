@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 55 (Easy: 27, Medium: 26, Hard: 2)
+Solved: 56 (Easy: 28, Medium: 26, Hard: 2)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -41,6 +41,7 @@ Solved: 55 (Easy: 27, Medium: 26, Hard: 2)
 | 50 | [Pow(x, n)](50-powx-n/) | Medium | 2026-12-13 |
 | 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-13 |
 | 1122 | [Relative Sort Array](1122-relative-sort-array/) | Easy | 2026-12-13 |
+| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-13 |
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-13 |
 | 206 | [Reverse Linked List](206-reverse-linked-list/) | Easy | 2026-12-13 |
 | 917 | [Reverse Only Letters](917-reverse-only-letters/) | Easy | 2026-12-13 |
@@ -59,5 +60,5 @@ Solved: 55 (Easy: 27, Medium: 26, Hard: 2)
 | 347 | [Top K Frequent Elements](347-top-k-frequent-elements/) | Medium | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 3483 | [Unique 3-Digit Even Numbers](3483-unique-3-digit-even-numbers/) | Easy | 2026-12-13 |
-| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-13 |
+| 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
