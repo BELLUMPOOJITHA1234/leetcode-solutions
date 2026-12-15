@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 57 (Easy: 29, Medium: 26, Hard: 2)
+Solved: 58 (Easy: 29, Medium: 27, Hard: 2)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -32,6 +32,7 @@ Solved: 57 (Easy: 29, Medium: 26, Hard: 2)
 | 141 | [Linked List Cycle](141-linked-list-cycle/) | Easy | 2026-12-15 |
 | 128 | [Longest Consecutive Sequence](128-longest-consecutive-sequence/) | Medium | 2026-12-15 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-15 |
+| 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-15 |
 | 876 | [Middle of the Linked List](876-middle-of-the-linked-list/) | Easy | 2026-12-15 |
 | 1482 | [Minimum Number of Days to Make m Bouquets](1482-minimum-number-of-days-to-make-m-bouquets/) | Medium | 2026-12-15 |
 | 3364 | [Minimum Positive Sum Subarray ](3364-minimum-positive-sum-subarray/) | Easy | 2026-12-15 |
@@ -61,5 +62,5 @@ Solved: 57 (Easy: 29, Medium: 26, Hard: 2)
 | 347 | [Top K Frequent Elements](347-top-k-frequent-elements/) | Medium | 2026-12-15 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-15 |
 | 3483 | [Unique 3-Digit Even Numbers](3483-unique-3-digit-even-numbers/) | Easy | 2026-12-15 |
-| 88 | [Merge Sorted Array](88-merge-sorted-array/) | Easy | 2026-12-15 |
+| 11 | [Container With Most Water](11-container-with-most-water/) | Medium | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
