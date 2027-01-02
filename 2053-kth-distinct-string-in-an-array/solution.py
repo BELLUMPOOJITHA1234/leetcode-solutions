@@ -1,4 +1,4 @@
-// 152 ms | 19.8 MB
+// 150 ms | 19.7 MB
 class Solution:
     def kthDistinct(self, arr: list[str], k: int) -> str:
         for word in arr:
